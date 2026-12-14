@@ -209,8 +209,11 @@ export const heritageSites: HeritageSite[] = [
     ],
     sources: [
       {
-        label: 'Philippine News Agency: Pangasinan mountain-volcano resort now drawing tourists (2022)',
-        url: 'https://alpha.pna.gov.ph/articles/1179302',
+        // alpha.pna.gov.ph no longer exists and the agency's new site dropped its 2022 articles,
+        // so this links the Internet Archive copy of the same article.
+        label:
+          'Philippine News Agency: Pangasinan mountain-volcano resort now drawing tourists (2022, archived copy)',
+        url: 'https://web.archive.org/web/20220802105510/https://www.pna.gov.ph/articles/1179302',
       },
       {
         label: 'Wikipedia: Mount Balungao',
