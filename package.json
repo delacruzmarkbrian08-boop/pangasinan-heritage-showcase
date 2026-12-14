@@ -1,0 +1,33 @@
+{
+  "name": "pangasinan-heritage-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pangasinan Heritage Digital Showcase: a mobile-first, accessible, statically exported Next.js 14 site built with Atomic Design.",
+  "author": "Mark Brian Delacruz",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "npx --yes serve@14 out",
+    "images": "node scripts/optimize-images.mjs",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "sharp": "^0.34.5",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,46 @@
+.root {
+  container-type: inline-size;
+  display: grid;
+  gap: var(--space-l);
+}
+
+.toolbar {
+  display: grid;
+  gap: var(--space-xs);
+  max-inline-size: 40rem;
+}
+
+.status {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-muted);
+}
+
+/*
+ * Intrinsic grid: as many 19rem columns as fit (1 on phones, 2 on tablets, 3 on desktops).
+ * auto-fit lets the remaining cards stretch, so a single search result gets the full
+ * width and the Heritage Card switches to its side-by-side layout on its own.
+ */
+.list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: var(--space-xl) var(--space-l);
+}
+
+/* Two-column widths: a lone card on the last row spans both columns instead of leaving a hole. */
+@container (min-width: 40rem) and (max-width: 60.99rem) {
+  .list > li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+.empty {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-s);
+  padding: var(--space-l);
+  border-radius: var(--radius-m);
+  background-color: var(--color-surface-tint);
+}

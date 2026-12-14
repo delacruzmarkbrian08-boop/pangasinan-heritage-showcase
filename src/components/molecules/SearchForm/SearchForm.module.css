@@ -1,0 +1,68 @@
+/* The form is a size container, so the button placement depends on the space it is given. */
+.form {
+  container-type: inline-size;
+  display: grid;
+  gap: var(--space-2xs);
+}
+
+.label {
+  font-weight: var(--font-weight-semibold);
+}
+
+/* Field and button share a row; when the row gets too narrow, the button wraps below. */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs);
+}
+
+.field {
+  position: relative;
+  flex: 1 1 14rem;
+}
+
+.fieldIcon {
+  position: absolute;
+  inset-inline-start: var(--space-xs);
+  top: 50%;
+  translate: 0 -50%;
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.input {
+  appearance: none;
+  inline-size: 100%;
+  min-block-size: var(--size-tap-target);
+  padding-block: var(--space-2xs);
+  padding-inline: calc(var(--space-xs) + 1.25em + var(--space-2xs)) var(--space-s);
+  border: 2px solid var(--color-border-control);
+  border-radius: var(--radius-s);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.input::placeholder {
+  color: var(--color-text-muted);
+  opacity: 1;
+}
+
+.input:hover {
+  border-color: var(--color-text-muted);
+}
+
+.submit {
+  flex: 0 0 auto;
+}
+
+.hint {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+/* Narrow containers (e.g. small phones): the wrapped button spans the full width. */
+@container (max-width: 22rem) {
+  .submit {
+    flex-basis: 100%;
+  }
+}

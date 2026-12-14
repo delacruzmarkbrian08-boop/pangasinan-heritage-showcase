@@ -1,0 +1,76 @@
+/*
+ * Typography atom. Sizes come from the fluid type scale tokens, which use clamp(),
+ * so text grows smoothly from phone to desktop without breakpoints.
+ * Font family, weight and letter spacing for h1–h4 are set in globals.css.
+ */
+
+/* ---------- Heading ---------- */
+.heading {
+  color: var(--color-text);
+  line-height: var(--line-height-snug);
+}
+
+.heading[data-size='4xl'] {
+  font-size: var(--font-size-4xl);
+  line-height: var(--line-height-tight);
+}
+
+.heading[data-size='3xl'] {
+  font-size: var(--font-size-3xl);
+  line-height: var(--line-height-tight);
+}
+
+.heading[data-size='2xl'] {
+  font-size: var(--font-size-2xl);
+}
+
+.heading[data-size='xl'] {
+  font-size: var(--font-size-xl);
+}
+
+.heading[data-size='lg'] {
+  font-size: var(--font-size-lg);
+}
+
+.heading[data-tone='inverse'] {
+  color: var(--color-text-inverse);
+}
+
+/* ---------- Text ---------- */
+.text {
+  color: var(--color-text);
+}
+
+.text[data-size='lg'] {
+  font-size: var(--font-size-lg);
+}
+
+.text[data-size='md'] {
+  font-size: var(--font-size-md);
+}
+
+.text[data-size='sm'] {
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+}
+
+.text[data-size='xs'] {
+  font-size: var(--font-size-xs);
+  line-height: 1.5;
+}
+
+.text[data-tone='muted'] {
+  color: var(--color-text-muted);
+}
+
+.text[data-tone='inverse'] {
+  color: var(--color-text-inverse);
+}
+
+.text[data-weight='semibold'] {
+  font-weight: var(--font-weight-semibold);
+}
+
+.text[data-measure] {
+  max-width: var(--size-measure);
+}

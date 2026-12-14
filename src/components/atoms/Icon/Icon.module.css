@@ -1,0 +1,16 @@
+/* Sized in em so icons scale with the text beside them and with browser zoom. */
+.icon {
+  flex-shrink: 0;
+  inline-size: 1.25em;
+  block-size: 1.25em;
+}
+
+.icon[data-size='sm'] {
+  inline-size: 1em;
+  block-size: 1em;
+}
+
+.icon[data-size='lg'] {
+  inline-size: 1.5em;
+  block-size: 1.5em;
+}

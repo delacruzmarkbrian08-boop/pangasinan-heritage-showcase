@@ -1,0 +1,46 @@
+{
+  "balungao-hot-spring": {
+    "width": 1600,
+    "height": 1000,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA8APt1cqUyopSQiMAgBEBuJYgC06CHgDzwuHCRSbLs2YAD+7UNOUyxLv8x8MVSjy8k83eLeuiSu/F8QBqd3H8dpPDsaKR/vGWFiJaaUE1VMB4ELyuAA"
+  },
+  "cape-bolinao-lighthouse": {
+    "width": 1600,
+    "height": 1000,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAA8APt1cpkyopSOiMAgBEBuJQBOmUABe10fGiqP252AA/d7tGEEbp1TrUhWwP897YrgKZwriHDdXs5tXa6+/CK/kt5mh/jiJ0AAA"
+  },
+  "hundred-islands": {
+    "width": 1600,
+    "height": 1000,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoYAA8APt1eqU2opSQiMAgBEBuJZgCdMoADTZlFoep/GAAA/sXdY2QIHKNS6N2dDLXfGzBx6lnDC+YGHogFgYSJ3p5mC8ti7ZVYiE1e9Ecl7k4I+66EE454MxdeLGc1cNAAAA=="
+  },
+  "pangasinan-panorama": {
+    "width": 1600,
+    "height": 1000,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoYAA8APt0+s1SooiWjmAEQG4lkAJ0ygAo84ddnAZy5bRBAAPff2pAUxtCi8s2dXC0q8Jq5EcpsITC+dtY8hrflb0urUS3Pb1i3ejpUsC9ATqTAAAA="
+  }
+}

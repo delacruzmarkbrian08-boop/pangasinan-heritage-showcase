@@ -1,0 +1,131 @@
+.main {
+  display: grid;
+  gap: var(--space-xl);
+  padding-block: var(--space-m) var(--space-section);
+}
+
+.back {
+  justify-self: start;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-xs);
+}
+
+/* Category tag: shown above the title, read after it (same pattern as the Heritage Card). */
+.category {
+  order: -1;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3xs);
+  padding: var(--space-3xs) var(--space-xs);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface-tint);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.town {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3xs);
+}
+
+/* Mobile first: one column. From 64em the visit panel moves beside the story and stays in view. */
+.columns {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+@media (min-width: 64em) {
+  .columns {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-2xl);
+  }
+
+  .visit {
+    position: sticky;
+    top: var(--space-l);
+  }
+}
+
+.story {
+  display: grid;
+  align-content: start;
+  gap: var(--space-m);
+}
+
+.highlights {
+  display: grid;
+  gap: var(--space-2xs);
+  max-width: var(--size-measure);
+  padding-inline-start: 1.25em;
+}
+
+.highlights li::marker {
+  color: var(--color-text-muted);
+}
+
+.visit {
+  display: grid;
+  gap: var(--space-m);
+  padding: var(--space-m);
+  border-radius: var(--radius-m);
+  background-color: var(--color-surface-tint);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  gap: var(--space-s);
+}
+
+.facts dt,
+.tips dt {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.facts dd {
+  font-weight: var(--font-weight-semibold);
+}
+
+.tips {
+  display: grid;
+  gap: var(--space-s);
+}
+
+.tips dt {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+}
+
+.tips dd {
+  font-size: var(--font-size-sm);
+}
+
+.sources {
+  display: grid;
+  gap: var(--space-xs);
+  font-size: var(--font-size-sm);
+}
+
+.sources ul {
+  display: grid;
+  gap: var(--space-2xs);
+  padding-inline-start: 1.25em;
+}
+
+.more {
+  display: grid;
+  gap: var(--space-l);
+  padding-block-start: var(--space-xl);
+  border-block-start: 2px solid var(--color-text);
+}

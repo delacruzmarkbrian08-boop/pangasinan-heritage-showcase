@@ -1,0 +1,101 @@
+/*
+ * Intrinsic grid: fits as many 10rem columns as the container allows
+ * (2 on a phone, 6 on a desktop) without any media query, so the atom
+ * adapts to whatever space it is placed in.
+ */
+.grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr));
+  gap: var(--space-l) var(--space-s);
+}
+
+.swatch {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3xs);
+}
+
+.chip {
+  aspect-ratio: 3 / 2;
+  margin-block-end: var(--space-2xs);
+  border-radius: var(--radius-s);
+  /* Hairline keeps very light colors (Salt, White) visible against the page. */
+  box-shadow: inset 0 0 0 1px var(--color-border);
+}
+
+.name {
+  font-weight: var(--font-weight-semibold);
+  overflow-wrap: anywhere;
+}
+
+.detail,
+.note {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Contrast checks ---------- */
+/* A size container: the row layout depends on the space the list is given, not the screen. */
+.checks {
+  container-type: inline-size;
+  list-style: none;
+  padding: 0;
+  display: grid;
+}
+
+.check {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  align-items: center;
+  gap: var(--space-2xs) var(--space-s);
+  padding-block: var(--space-s);
+  border-top: 1px solid var(--color-border);
+}
+
+.checkText,
+.checkResult {
+  display: grid;
+}
+
+/* Narrow (any phone): the result sits under the description. From 36rem: in its own column. */
+.checkResult {
+  grid-column: 2;
+}
+
+@container (min-width: 36rem) {
+  .check {
+    grid-template-columns: 3rem 1fr 12rem;
+  }
+
+  .checkResult {
+    grid-column: auto;
+    text-align: end;
+  }
+}
+
+.textSample,
+.ringSample {
+  display: grid;
+  place-items: center;
+  inline-size: 3rem;
+  block-size: 2.5rem;
+  border-radius: var(--radius-s);
+  box-shadow: inset 0 0 0 1px var(--color-border);
+}
+
+.textSample {
+  font-weight: var(--font-weight-semibold);
+}
+
+.ringSample {
+  border: var(--size-focus-ring) solid;
+  box-shadow: none;
+}
+
+.ratio {
+  font-weight: var(--font-weight-semibold);
+  font-variant-numeric: tabular-nums;
+}

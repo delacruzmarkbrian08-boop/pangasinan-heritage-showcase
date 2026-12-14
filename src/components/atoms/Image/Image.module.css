@@ -1,0 +1,35 @@
+.picture {
+  display: block;
+  overflow: hidden;
+}
+
+.picture[data-rounded] {
+  border-radius: var(--radius-m);
+}
+
+/* Fixed crop boxes. aspect-ratio reserves the space before the file loads. */
+.picture[data-ratio='16/10'] {
+  aspect-ratio: 16 / 10;
+}
+
+.picture[data-ratio='4/3'] {
+  aspect-ratio: 4 / 3;
+}
+
+.picture[data-ratio='1/1'] {
+  aspect-ratio: 1 / 1;
+}
+
+.img {
+  inline-size: 100%;
+  block-size: auto;
+  /* The blurred preview is set inline as background-image; it stretches to fill the box. */
+  background-size: cover;
+  background-position: center;
+  background-color: var(--color-surface-tint);
+}
+
+.picture[data-ratio] .img {
+  block-size: 100%;
+  object-fit: cover;
+}

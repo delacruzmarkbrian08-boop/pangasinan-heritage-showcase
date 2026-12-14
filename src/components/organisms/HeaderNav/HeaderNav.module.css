@@ -1,0 +1,77 @@
+.header {
+  border-block-end: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+}
+
+/* Mobile first: logo and Menu button share a row; the open menu wraps onto its own row. */
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2xs) var(--space-s);
+  min-block-size: 4rem;
+  padding-block: var(--space-2xs);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2xs);
+  min-block-size: var(--size-tap-target);
+  color: var(--color-text);
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-display);
+  letter-spacing: var(--tracking-display);
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--color-text);
+}
+
+.mark {
+  inline-size: 2rem;
+  block-size: 2rem;
+}
+
+.nav {
+  display: none;
+  flex-basis: 100%;
+  padding-block: var(--space-2xs) var(--space-s);
+}
+
+.nav[data-open] {
+  display: block;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3xs);
+}
+
+/* Tablets and up: links move into the bar, the Menu button is no longer needed. */
+@media (min-width: 48em) {
+  .bar {
+    flex-wrap: nowrap;
+  }
+
+  .bar .toggle {
+    display: none;
+  }
+
+  .nav,
+  .nav[data-open] {
+    display: block;
+    flex-basis: auto;
+    padding: 0;
+  }
+
+  .list {
+    display: flex;
+    gap: var(--space-2xs);
+  }
+}

@@ -1,0 +1,321 @@
+/* Styles for the design-system documentation page only (not part of the component library). */
+
+/* ---------- Page ---------- */
+.page {
+  display: grid;
+  gap: var(--space-section);
+  padding-block: var(--space-section);
+}
+
+.intro {
+  display: grid;
+  gap: var(--space-s);
+  max-width: var(--size-measure);
+}
+
+.contents {
+  display: grid;
+  gap: var(--space-xs);
+  padding: var(--space-m);
+  border-radius: var(--radius-m);
+  background-color: var(--color-surface-tint);
+}
+
+.contentsList {
+  list-style: none;
+  padding: 0;
+  display: grid;
+}
+
+.contentsList a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--size-tap-target);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* ---------- Section ---------- */
+.section {
+  display: grid;
+  gap: var(--space-l);
+  padding-block-start: var(--space-m);
+  border-block-start: 2px solid var(--color-text);
+  scroll-margin-block-start: var(--space-m);
+}
+
+.sectionHeader {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.titleRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2xs) var(--space-s);
+}
+
+.level {
+  padding: var(--space-3xs) var(--space-xs);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface-tint);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.subheading {
+  font-size: var(--font-size-xl);
+}
+
+/* ---------- Specimen ---------- */
+.specimen {
+  display: grid;
+  gap: var(--space-2xs);
+}
+
+.stage {
+  display: grid;
+  gap: var(--space-m);
+  align-items: start;
+  justify-items: start;
+  padding: var(--space-m);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-m);
+  background-color: var(--color-surface);
+}
+
+.stage[data-row] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.stage[data-dark] {
+  border-color: transparent;
+  background-color: var(--color-surface-inverse);
+  color: var(--color-text-inverse);
+}
+
+.caption {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.narrow {
+  inline-size: min(100%, 20rem);
+}
+
+.stack {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+/* ---------- Type scale ---------- */
+.typeList {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  inline-size: 100%;
+}
+
+.typeRow {
+  display: grid;
+  gap: var(--space-xs);
+  padding-block: var(--space-m);
+  border-block-start: 1px solid var(--color-border);
+}
+
+.typeRow:first-child {
+  border-block-start: 0;
+  padding-block-start: 0;
+}
+
+@media (min-width: 48em) {
+  .typeRow {
+    grid-template-columns: 13rem 1fr;
+    gap: var(--space-l);
+    align-items: baseline;
+  }
+}
+
+.meta {
+  display: grid;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.metaName {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+}
+
+.sampleHeading {
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-display);
+  letter-spacing: var(--tracking-display);
+  line-height: var(--line-height-tight);
+  text-wrap: balance;
+}
+
+.sampleText {
+  max-width: var(--size-measure);
+}
+
+/* ---------- Icons ---------- */
+.iconGrid {
+  list-style: none;
+  padding: 0;
+  inline-size: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 7.5rem), 1fr));
+  gap: var(--space-s);
+}
+
+.iconCell {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2xs);
+  padding: var(--space-s) var(--space-2xs);
+  border-radius: var(--radius-s);
+  background-color: var(--color-bg);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+.iconCell svg {
+  font-size: 1.5rem;
+  color: var(--color-text);
+}
+
+.inlineDemo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2xs);
+}
+
+/* ---------- Images ---------- */
+.imageGrid {
+  inline-size: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-m);
+}
+
+.imageFigure {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2xs);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+/* ---------- Spacing ---------- */
+.spaceList {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--space-xs);
+  inline-size: 100%;
+}
+
+.spaceRow {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  align-items: center;
+  gap: var(--space-s);
+  font-size: var(--font-size-sm);
+}
+
+.spaceBar {
+  block-size: var(--space-xs);
+  border-radius: 2px;
+  background-color: var(--color-surface-inverse);
+}
+
+.breakpoints {
+  list-style: none;
+  padding: 0;
+  inline-size: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+  gap: var(--space-s);
+}
+
+.breakpoint {
+  display: grid;
+  gap: var(--space-3xs);
+  padding: var(--space-s);
+  border-radius: var(--radius-s);
+  background-color: var(--color-surface-tint);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.breakpointValue {
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-display);
+  font-size: var(--font-size-xl);
+  color: var(--color-text);
+}
+
+/* ---------- Molecule demos ---------- */
+.narrowCard {
+  inline-size: min(100%, 22rem);
+}
+
+.wideCard {
+  inline-size: 100%;
+  max-inline-size: 52rem;
+}
+
+.formDemo {
+  inline-size: min(100%, 34rem);
+}
+
+.navDemo {
+  inline-size: 100%;
+}
+
+.navDemoList {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3xs);
+}
+
+@media (min-width: 48em) {
+  .navDemoList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2xs);
+  }
+}
+
+/* ---------- Contents groups ---------- */
+.contentsGroups {
+  display: grid;
+  gap: var(--space-s) var(--space-l);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+}
+
+.contentsGroup {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3xs);
+}
+
+.contentsGroup h3 {
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family-body);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Organism demos ---------- */
+.headerDemo {
+  inline-size: 100%;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-s);
+}

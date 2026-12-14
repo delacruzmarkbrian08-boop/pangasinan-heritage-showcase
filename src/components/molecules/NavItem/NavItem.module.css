@@ -1,0 +1,53 @@
+/*
+ * Mobile first: a full-width 48px row, easy to tap inside the menu panel.
+ * From 48em (tablets and up) it becomes a compact inline item in the header bar.
+ */
+.link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2xs);
+  min-block-size: 3rem;
+  padding-inline: var(--space-s);
+  border-radius: var(--radius-s);
+  color: var(--color-text);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+}
+
+.link:hover {
+  background-color: var(--color-surface-tint);
+  color: var(--color-text);
+}
+
+/* Current page: dark pill + sun dot (the "you are here" marker). */
+.link[aria-current='page'],
+.link[aria-current='page']:hover {
+  background-color: var(--color-surface-inverse);
+  color: var(--color-text-inverse);
+}
+
+.link[aria-current='page']::after {
+  content: '';
+  flex-shrink: 0;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  margin-inline-start: auto;
+  border-radius: 50%;
+  background-color: var(--color-marker);
+}
+
+@media (min-width: 48em) {
+  .link {
+    min-block-size: var(--size-tap-target);
+    padding-inline: var(--space-xs);
+    border-radius: var(--radius-pill);
+  }
+
+  .link[aria-current='page'] {
+    padding-inline: var(--space-s);
+  }
+
+  .link[aria-current='page']::after {
+    margin-inline-start: var(--space-3xs);
+  }
+}
