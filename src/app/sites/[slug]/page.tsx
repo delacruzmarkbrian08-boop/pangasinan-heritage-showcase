@@ -7,9 +7,9 @@ import styles from './page.module.css';
 
 type SitePageProps = { params: { slug: string } };
 
-// One static page per site is generated at build time; any other slug is a 404.
-export const dynamicParams = false;
-
+// One static page per site is generated at build time; the host answers any other slug with the
+// 404 page. (No `dynamicParams = false`: with `output: 'export'`, the Next.js 14 dev server treats
+// it as a missing generateStaticParams() and answers every site page with an error.)
 export function generateStaticParams() {
   return heritageSites.map((site) => ({ slug: site.slug }));
 }
