@@ -26,7 +26,11 @@ export type ImageProps = {
   className?: string;
 };
 
-const fileUrl = (name: string, width: number, ext: string) => `/images/${name}-${width}.${ext}`;
+/** '' locally; '/<repository>' on GitHub Pages (see next.config.mjs). Next.js does not add it to plain <img> URLs. */
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+
+const fileUrl = (name: string, width: number, ext: string) =>
+  `${basePath}/images/${name}-${width}.${ext}`;
 
 /**
  * Image atom: a responsive <picture> built from the pre-optimized files in public/images.
